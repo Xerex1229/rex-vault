@@ -24,3 +24,7 @@
 - Rex is at the bukid most of the time: phone only, no computer. The school PC is DESKTOP-90GD75U (on). The laptop LAPTOP-RFSTJMDH is off.
 - School PC needs to stay on with Freebuff Desktop until Jan 4.
 - His main Facebook account (John Rex Mabasa) is private. Only the Rex account is used, and never save credentials.
+
+## Skills sa bawat session (2027-01-01 20:47)
+- Bawat coding session ay may skills: sa simula ng bawat brief, sabihin na gamitin ang `system-workflow` at `agent-swarm` (isang manager, maximum subagents), at ang iba pang skills na kailangan sa task.
+- Buong listahan: `rules/skills.md`.
