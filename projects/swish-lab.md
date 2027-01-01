@@ -13,3 +13,11 @@ NBA picks and live analysis app.
 ## Open points
 - Push and deploy only with Rex's say.
 - Call lock is not finished.
+
+## Notes moved here from the repo (2027-01-01)
+- [[projects/swish-lab/AGENTS|AGENTS]] - features, rules and architecture notes
+- [[projects/swish-lab/bugs|Bugs]] - every fixed bug with cause and verification
+- [[projects/swish-lab/backlog|Backlog]]
+- [[projects/swish-lab/designs|Designs]] - EGM design workflow
+
+The SWISH LAB repo no longer keeps markdown notes. All notes live in this vault.

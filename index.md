@@ -5,7 +5,7 @@
 - [[tasks/todo|Open tasks]]
 
 ## Projects
-- [[projects/swish-lab|SWISH LAB]]
+- [[projects/swish-lab|SWISH LAB]] (notes: [[projects/swish-lab/AGENTS|Agents & rules]], [[projects/swish-lab/bugs|Bugs fixed]], [[projects/swish-lab/backlog|Backlog]], [[projects/swish-lab/designs|Designs]])
 - [[projects/student-assistance-system|Student Assistance System]]
 - [[projects/c-trackqr|C-TRACKQR System]]
 - [[projects/side-projects|Side projects]]
