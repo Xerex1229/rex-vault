@@ -1,0 +1,23 @@
+# Open tasks
+
+Status: open, doing, done. Keep the newest request at the top of its project.
+
+## SWISH LAB
+- [ ] Top Picks page, slip builder, Research tabs (Teams, Lineups, Matchups, Player Checker), Live, My Record all working
+- [ ] Player Checker: search box, OUT/DTD injury status, green/red bar chart against the line, Most Likely Props cards, Why it fits and Risks & context boxes
+- [ ] Smooth animation and skeleton loading like NightCourt
+- [ ] Worker cleanup and final checks
+- [ ] Call lock: a recommended call stays even when chance or odds drop later
+- [ ] Docs (AGENTS.md and bugs.md) updated for the AI Studio front end and the 2027-01-01 deploy fixes
+
+## Other systems
+- [ ] STUDENT ASSISTANCE SYSTEM
+- [ ] C-TRACKQR SYSTEM
+- [ ] daily-nba-analyst
+- [ ] YT SHORT AUTOMATIONS
+- [ ] SHORTS FACTORY
+- [ ] MONEYFUCK
+
+## Routine
+- [ ] FB/Messenger check every 15 min: read Main chat only, reply only to the Rex chat
+- [ ] After everything is clean: shut down the laptop, pause the time, he is going to sleep
