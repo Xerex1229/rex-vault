@@ -26,5 +26,5 @@
 - His main Facebook account (John Rex Mabasa) is private. Only the Rex account is used, and never save credentials.
 
 ## Skills sa bawat session (2027-01-01 20:47)
-- Bawat coding session ay may skills: sa simula ng bawat brief, sabihin na gamitin ang `system-workflow` at `agent-swarm` (isang manager, maximum subagents), at ang iba pang skills na kailangan sa task.
+- Bawat coding session ay may skills: sa simula ng bawat chat, rineview ang `rules/skills.md`, piliin kung alin ang applicable, at gamitin. Gamitin ang `system-workflow` at `agent-swarm` (isang manager, maximum subagents) kasama ng iba pang skills na kailangan sa task.
 - Buong listahan: `rules/skills.md`.
