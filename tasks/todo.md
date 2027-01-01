@@ -11,6 +11,7 @@ Status: open, doing, done. Keep the newest request at the top of its project.
 - [ ] Docs (AGENTS.md and bugs.md) updated for the AI Studio front end and the 2027-01-01 deploy fixes
 
 ## Other systems
+- [ ] Add one AGENTS.md to each other system repo (SAS, C-TRACKQR, etc.) that points agents to rex-vault (Rex said: next time)
 - [ ] STUDENT ASSISTANCE SYSTEM
 - [ ] C-TRACKQR SYSTEM
 - [ ] daily-nba-analyst
