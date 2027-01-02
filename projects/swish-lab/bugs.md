@@ -333,3 +333,9 @@ expected behavior, severity, status.
 - Reports predicted-vs-actual chance, calibration gap, model Brier score, prior-period baseline Brier score and probability bins. It excludes pending/push/non-prop/invalid records.
 - The report is diagnostic only and never modifies model chances or pick gates. Require a meaningful holdout sample before calibration changes; this workspace has no live history export to justify changing prediction values.
 - Verified with six focused tests, TypeScript validation, syntax checks, and the protected prototype verifier.
+
+
+## 2027-01-02 Top 5 and Live selection
+- Daily Top 5 now uses up to five qualifying player props only, one per player, ranked by `propLegScore`; handicaps and totals remain available outside the Top 5. The Picks page description matches the 65% chance, 1.70 odds and 7-of-last-10 gate.
+- Live parlay suggestions now use the live 1.60 odds gate without applying the incompatible pregame 65% chance threshold.
+- Validation: worker syntax, calibration tests, app TypeScript, and protected prototype checks passed. Browser preview was verified using clearly labelled synthetic demo picks; external API/font requests were unavailable in this environment. No deployment.
