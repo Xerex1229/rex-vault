@@ -3,6 +3,7 @@
 Status: open, doing, done. Keep the newest request at the top of its project.
 
 ## SWISH LAB
+- [x] Add chronological holdout evaluation for settled pregame prop chances, with per-type calibration and a prior-period Brier baseline
 - [ ] Top Picks page, slip builder, Research tabs (Teams, Lineups, Matchups, Player Checker), Live, My Record all working
 - [ ] Player Checker: search box, OUT/DTD injury status, green/red bar chart against the line, Most Likely Props cards, Why it fits and Risks & context boxes
 - [ ] Smooth animation and skeleton loading like NightCourt
