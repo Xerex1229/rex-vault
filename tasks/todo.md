@@ -3,6 +3,7 @@
 Status: open, doing, done. Keep the newest request at the top of its project.
 
 ## SWISH LAB
+- [x] Apply full research gate to every player-prop recommendation and Top 5 candidate; stale pins/flags cannot bypass it
 - [x] Make Top 5 rank qualifying player props by `propLegScore` and keep Live parlay suggestions on the 1.60 odds rule
 - [x] Add chronological holdout evaluation for Top 5 props, other pregame props and real-market live quarter calls, with baselines and per-type results
 - [ ] Top Picks page, slip builder, Research tabs (Teams, Lineups, Matchups, Player Checker), Live, My Record all working
