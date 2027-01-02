@@ -339,3 +339,9 @@ expected behavior, severity, status.
 - Daily Top 5 now uses up to five qualifying player props only, one per player, ranked by `propLegScore`; handicaps and totals remain available outside the Top 5. The Picks page description matches the 65% chance, 1.70 odds and 7-of-last-10 gate.
 - Live parlay suggestions now use the live 1.60 odds gate without applying the incompatible pregame 65% chance threshold.
 - Validation: worker syntax, calibration tests, app TypeScript, and protected prototype checks passed. Browser preview was verified using clearly labelled synthetic demo picks; external API/font requests were unavailable in this environment. No deployment.
+
+
+## 2027-01-02 Full player-prop research gate
+- The Worker now checks all stored posted player-prop candidates against the market/date gate plus recent-line cushion, minutes trend, assist-role and opponent context before ranking; Top 5 is chosen from the full pool, capped at five unique players. The same full research gate filters recommended props and pinned recommendations.
+- The client revalidates server Top 5 flags against the same market, last-10, Manila-date and research gates so stale flags cannot bypass checks.
+- Worker syntax, TypeScript, six calibration tests, focused pick-research tests, app production build and prototype verification passed. Build reports the existing large-chunk advisory. Browser preview used demo/history data; no deploy.
