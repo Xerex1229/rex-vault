@@ -329,7 +329,7 @@ expected behavior, severity, status.
 - **Deployed**: 2027-01-01 19:40 PHT, version d9073fc6.
 
 ## 2027-01-02 Historical chance evaluation
-- Added `scripts/evaluate-calibration.mjs` and `npm run calibration:report -- <rec-history.json> [holdout-days]` to evaluate settled pregame prop recommendations chronologically, split by prop type.
+- Added `scripts/evaluate-calibration.mjs` and `npm run calibration:report -- <rec-history.json> [holdout-days]` to evaluate settled Top 5 props, other pregame props and real-market live quarter calls separately; pregame props are also split by prop type.
 - Reports predicted-vs-actual chance, calibration gap, model Brier score, prior-period baseline Brier score and probability bins. It excludes pending/push/non-prop/invalid records.
 - The report is diagnostic only and never modifies model chances or pick gates. Require a meaningful holdout sample before calibration changes; this workspace has no live history export to justify changing prediction values.
-- Verified with five focused tests, TypeScript validation, syntax checks, and the protected prototype verifier.
+- Verified with six focused tests, TypeScript validation, syntax checks, and the protected prototype verifier.
