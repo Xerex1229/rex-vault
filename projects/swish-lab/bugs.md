@@ -332,4 +332,4 @@ expected behavior, severity, status.
 - Added `scripts/evaluate-calibration.mjs` and `npm run calibration:report -- <rec-history.json> [holdout-days]` to evaluate settled pregame prop recommendations chronologically, split by prop type.
 - Reports predicted-vs-actual chance, calibration gap, model Brier score, prior-period baseline Brier score and probability bins. It excludes pending/push/non-prop/invalid records.
 - The report is diagnostic only and never modifies model chances or pick gates. Require a meaningful holdout sample before calibration changes; this workspace has no live history export to justify changing prediction values.
-- Verified with four focused tests, TypeScript validation, syntax checks, and the protected prototype verifier.
+- Verified with five focused tests, TypeScript validation, syntax checks, and the protected prototype verifier.
